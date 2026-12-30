@@ -17,6 +17,10 @@
 
 A thermodynamically-grounded ecological recovery framework for the southern Minnesota corridor (Fairmont/Martin County and surrounding agricultural zones), designed to be executable at the hyper-local level when industrial agriculture subsidies, supply chains, or chemical input systems fail.
 
+NEWER WORK 2026-12-29: Leuenberger, Doser, Belitz, Ries, Haddad, Thogmartin & Zipkin, "Three decades of declines restructure butterfly communities in the Midwestern United States" · PNAS 122(33):e2501340122 · doi:10.1073/pnas.2501340122 · 2025-08-04 · ABSTRACT (open access page); Leroy, Jarzyna & Keil, "Acceleration hotspots of North American birds' decline are associated with agriculture" · Science 391(6788):917-921 · doi:10.1126/science.ads0871 · 2026-02-26 · ABSTRACT
+relation: EXTENDS-AVAILABLE · OBSERVED
+scope: Two regional multi-decade series beside the local observation below: Midwestern butterfly monitoring (1992-2023, 136 species; 59 declined, none increased, annual trends −1.2 to −6.9%/yr) and North American Breeding Bird Survey routes (1987-2021, 261 species; 47% significantly declining, with hotspots of accelerating decline in the Midwest, California and Mid-Atlantic matching agricultural intensity). The bird paper's acceleration hotspots cover this corridor's region and name agriculture as the main associated driver. These are the comparative baselines the hyper-local tracking in this repo can be set against; neither paper covers Martin County specifically. The field observation below is kept as written.
+
 ## The Problem
 
 170+ miles of southern Minnesota corridor showing zero insect activity, zero bird activity, zero visible wildlife in peak spring migration (March 2026). Monoculture corn/soybean agriculture has extracted millennia of accumulated soil energy in ~15 years. Water systems contaminated. Microbial substrate collapsing. Small towns face 100% external resource dependency with zero local ecological resilience.
